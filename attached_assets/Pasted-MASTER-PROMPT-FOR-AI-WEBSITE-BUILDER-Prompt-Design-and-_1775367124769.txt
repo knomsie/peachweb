@@ -1,0 +1,382 @@
+MASTER PROMPT FOR AI WEBSITE BUILDER
+
+Prompt:
+
+Design and restructure my existing website to match the layout, visual style, and modern SaaS design used by https://dreamtechlabs.co.za
+, while using the content and structure defined in the Sparkling Peach Website Structure & Content Plan.
+
+The goal is to make my website look as professional, clean, and modern as DreamTech Labs, but with Sparkling Peach branding and content.
+
+Also review the current content from my existing website:
+
+https://gilded-lebkuchen-0eab1b.netlify.app
+
+Reuse any useful content but reorganize it according to the structure below.
+
+Design Style (Very Important)
+
+Match the visual design style of DreamTech Labs.
+
+Design characteristics:
+
+• modern SaaS technology company
+• clean professional layout
+• minimal design
+• large typography
+• card-based sections
+• rounded UI elements
+• subtle shadows
+• gradient accents
+
+Color palette inspiration:
+
+• white or light background
+• dark text
+• blue / purple gradient accents
+• modern tech aesthetic
+
+Typography:
+
+• Inter or Poppins
+• large headings
+• very readable body text
+
+UX principles:
+
+• mobile first
+• fast loading
+• accessibility friendly
+• professional (not trendy startup chaos)
+
+Navigation Structure
+
+Top navigation menu:
+
+Home
+About
+Services
+Compliance
+Projects
+Technology
+Team
+Testimonials
+Contact
+
+Sticky navigation bar with CTA button:
+
+Start a Project
+
+Page Structure
+
+Build the following pages and sections.
+
+HOME PAGE
+
+Hero Section
+
+Headline:
+
+Building secure, compliant, and scalable digital systems
+
+Subheading:
+
+We help businesses design, integrate, and automate technology they can trust.
+
+Buttons:
+
+Start a Project
+Contact Us
+
+Right side:
+
+abstract tech illustration or subtle gradient graphic
+
+What We Do
+
+Display in card layout
+
+System-to-system integrations
+AI-driven automation
+Secure application development
+DevOps & CI/CD pipelines
+
+Each card should include:
+
+icon
+short explanation
+
+Compliance First
+
+Highlight trust and security.
+
+Cyber Essentials (UK)
+GDPR compliance by design
+Accessibility compliance (WCAG 2.1+)
+
+Include trust icons or visual indicators.
+
+How We Work
+
+Timeline style section.
+
+Discovery & requirements
+Design & architecture
+Secure build
+Deployment & monitoring
+Continuous improvement
+
+Testimonials
+
+1–3 client quotes.
+
+Card layout.
+
+Final CTA Section
+
+Large section with gradient background.
+
+Headline:
+
+Let’s build something solid.
+
+Buttons:
+
+Start a Project
+Contact Us
+
+ABOUT PAGE
+
+Mission
+
+To build secure, reliable, and compliant digital systems that solve real business problems.
+
+Vision
+
+To be a trusted technology partner for organisations that value quality, security, and long-term thinking.
+
+Company Background
+
+Founded: [Year]
+
+Years in business: [X]
+
+UK-based company.
+
+Remote-first where appropriate.
+
+Legal Structure
+
+Company legal structure
+Ownership transparency
+
+Location
+
+United Kingdom
+
+SERVICES PAGE
+
+Each service should have its own card/section.
+
+System-to-System Integrations
+
+• API integrations
+• CRM / ERP / payment systems
+• secure data exchange
+
+Outcome:
+
+Reliable connected systems.
+
+AI Business Flows & Processes
+
+• workflow automation
+• AI assisted decision flows
+• process optimisation
+
+Outcome:
+
+Smarter operations and reduced manual work.
+
+Design Standards & UX
+
+• accessibility-first design
+• WCAG 2.1 compliance
+• usability-focused interfaces
+
+Outcome:
+
+inclusive and easy-to-use software.
+
+DevOps & CI/CD
+
+• automated testing
+• secure deployments
+• monitoring and logging
+
+Outcome:
+
+stable and scalable infrastructure.
+
+COMPLIANCE & STANDARDS PAGE
+
+Cyber Essentials
+
+Secure infrastructure practices.
+
+Risk reduction for clients.
+
+GDPR Compliance
+
+Data protection by design.
+
+Secure storage and handling.
+
+Privacy-first architecture.
+
+Accessibility
+
+WCAG 2.1 compliance.
+
+Inclusive design practices.
+
+Security Philosophy
+
+Least privilege access
+Secure by default
+Clear documentation and transparency
+
+PROJECTS PAGE
+
+Showcase case studies.
+
+Each project card includes:
+
+Project name
+Problem
+Solution
+Technology stack
+Outcome
+
+Allow linking to deeper case studies.
+
+TECHNOLOGY & DELIVERY PAGE
+
+Tech Stack Sections
+
+Frontend
+Backend
+Databases
+Cloud infrastructure
+AI tools
+
+DevOps
+
+Version control
+Automated pipelines
+Deployment strategy
+Monitoring and alerts
+
+Architecture Principles
+
+Modular
+Scalable
+Secure
+Maintainable
+
+TEAM PAGE
+
+Leadership section.
+
+Paul
+
+Bio
+Experience
+Technical focus
+
+Duncan
+
+Bio
+Experience
+Technical focus
+
+Optional:
+
+trusted partners or contractors.
+
+TESTIMONIALS PAGE
+
+Client quotes.
+
+Each testimonial includes:
+
+Quote
+Client name or anonymised company
+Role / title
+
+CONTACT PAGE
+
+Contact form fields:
+
+Name
+Email
+Company
+Message
+
+Include:
+
+email address
+UK location
+CTA:
+
+Start a conversation
+
+Optional section:
+
+"What to include when contacting us"
+
+Technical Requirements
+
+Build using a modern SaaS frontend stack:
+
+React / Next.js
+Tailwind CSS
+Responsive design
+SEO friendly
+
+Components:
+
+Navbar
+Hero
+Card grids
+Feature sections
+Testimonials
+Contact form
+Footer
+
+Footer
+
+Include:
+
+Navigation links
+Company description
+Contact email
+Copyright
+
+Important Instruction
+
+Keep the content structure defined in the Sparkling Peach document, but make the visual style, layout spacing, and component design similar to DreamTech Labs.
+
+The website should feel like:
+
+• a professional UK technology consultancy
+• trustworthy
+• security focused
+• enterprise ready
+
+Bonus instruction
+
+If useful, analyze the existing content from:
+
+https://gilded-lebkuchen-0eab1b.netlify.app
+
+and reuse it where appropriate while reorganizing it into the structure above.

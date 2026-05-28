@@ -1,0 +1,208 @@
+Sparkling Peach – Website Structure & Content Plan
+Document Purpose
+This document defines the website structure, page content, and design principles for the Sparkling Peach website.
+Once agreed, this will be used as the source of truth for design and development.
+________________________________________
+1. Website Goals
+•	Clearly explain what Sparkling Peach does
+•	Establish credibility and trust (security, compliance, experience)
+•	Attract UK-based businesses needing secure, scalable systems
+•	Make it easy for potential clients to contact us
+•	Serve as a foundation for future growth (projects, blog, hiring)
+________________________________________
+2. Target Audience
+•	SMEs and growing businesses
+•	Technical and non-technical decision makers
+•	UK organisations with compliance requirements
+•	Companies needing:
+o	System integrations
+o	Secure platforms
+o	AI-driven automation
+o	Reliable DevOps pipelines
+________________________________________
+3. Site Map (Pages)
+1.	Home
+2.	About Sparkling Peach
+3.	Services
+4.	Compliance & Standards
+5.	Projects & Case Work
+6.	Technology & Delivery
+7.	Team
+8.	Client Testimonials
+9.	Contact Us
+________________________________________
+4. Page-by-Page Content
+________________________________________
+4.1 Home
+Purpose
+Immediately communicate value, credibility, and how to engage.
+Sections
+Hero Section
+•	Headline:
+Building secure, compliant, and scalable digital systems
+•	Subheading:
+We help businesses design, integrate, and automate technology they can trust.
+•	CTA: Contact Us / Start a Project
+What We Do
+•	System-to-system integrations
+•	AI-driven business flows and automation
+•	Secure application development
+•	DevOps and CI/CD pipelines
+Compliance First
+•	Cyber Essentials (UK)
+•	GDPR compliance by design
+•	Accessibility compliance (WCAG 2.1+)
+How We Work
+•	Discovery & requirements
+•	Design & architecture
+•	Secure build
+•	Deployment & monitoring
+•	Continuous improvement
+Client Testimonials (Short)
+•	1–3 brief quotes
+Final CTA
+•	Let’s build something solid.
+________________________________________
+4.2 About Sparkling Peach
+Purpose
+Build trust, transparency, and legitimacy.
+Sections
+Mission
+•	To build secure, reliable, and compliant digital systems that solve real business problems.
+Vision
+•	To be a trusted technology partner for organisations that value quality, security, and long-term thinking.
+Company Background
+•	Founded: [Year]
+•	Years in business: [X]
+•	UK-based, remote-first where appropriate
+Legal Structure & Ownership
+•	Company legal structure
+•	Ownership details
+Office Location
+•	UK (remote / hybrid as applicable)
+________________________________________
+4.3 Services
+Purpose
+Clearly explain what clients can engage Sparkling Peach for.
+Services
+System-to-System Integrations
+•	API integrations
+•	CRM, ERP, payment, and third-party platforms
+•	Secure data exchange
+AI Business Flows & Processes
+•	Workflow automation
+•	AI-assisted decision processes
+•	Process optimisation (not hype-driven AI)
+Design Standards & UX Practices
+•	Accessibility-first design
+•	WCAG 2.1 compliance
+•	Usability-focused interfaces
+DevOps & CI/CD Pipelines
+•	Automated testing
+•	Secure deployments
+•	Monitoring, logging, and rollback strategies
+Each service includes:
+•	What it is
+•	Who it’s for
+•	Business outcome
+________________________________________
+4.4 Compliance & Standards
+Purpose
+Demonstrate seriousness about security, privacy, and accessibility.
+Cyber Essentials (UK)
+•	Secure infrastructure practices
+•	Risk reduction for clients
+GDPR Compliance
+•	Data protection by design
+•	Secure data handling and storage
+•	Privacy-first architecture
+Accessibility Compliance
+•	WCAG 2.1 (and future-ready)
+•	Inclusive design approach
+Security Philosophy
+•	Least privilege
+•	Secure by default
+•	Transparency and documentation
+________________________________________
+4.5 Projects & Case Work
+Purpose
+Show capability and experience.
+Featured Projects
+Each project includes:
+•	Overview
+•	Problem statement
+•	Solution
+•	Technologies used
+•	Outcome
+Paul & Duncan Projects
+•	Linked Google Doc
+•	Standard project template:
+o	Project name
+o	Role & responsibility
+o	Tech stack
+o	Challenges
+o	Results
+________________________________________
+4.6 Technology & Delivery
+Purpose
+Speak confidently to technical stakeholders.
+Tech Stack
+•	Frontend technologies
+•	Backend frameworks
+•	Databases
+•	Cloud & infrastructure
+•	AI tooling
+DevOps & CI/CD
+•	Version control
+•	Automated pipelines
+•	Deployment strategies
+•	Monitoring & alerts
+Architecture Principles
+•	Modular
+•	Scalable
+•	Secure
+•	Maintainable
+________________________________________
+4.7 Team
+Purpose
+Humanise the company without overstating size.
+Leadership Team
+•	Paul – Bio, experience, focus
+•	Duncan – Bio, experience, focus
+Optional:
+•	Trusted partners and contractors
+________________________________________
+4.8 Client Testimonials
+Purpose
+Social proof and credibility.
+Content
+•	Client quote
+•	Company name (or anonymised)
+•	Role/title
+________________________________________
+4.9 Contact Us
+Purpose
+Make engagement easy.
+Sections
+•	Contact form
+•	Email address
+•	Location (UK)
+•	CTA: Start a conversation
+Optional:
+•	“What to include when contacting us”
+________________________________________
+5. Design & UX Standards
+•	Clean, minimal design
+•	Accessibility-first colour contrast
+•	Clear typography
+•	Mobile-first approach
+•	Performance-focused (fast load times)
+•	Professional, not trendy
+________________________________________
+6. Next Steps
+1.	Finalise page structure
+2.	Agree tone and brand voice
+3.	Select website platform
+4.	Write final content
+5.	Begin design and development
+

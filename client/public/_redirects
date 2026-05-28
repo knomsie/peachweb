@@ -1,0 +1,4 @@
+/assets/* /assets/:splat 200
+/favicon.png /favicon.png 200
+/opengraph.jpg /opengraph.jpg 200
+/* /index.html 200
